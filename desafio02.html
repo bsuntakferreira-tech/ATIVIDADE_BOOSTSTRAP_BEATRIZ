@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio 02 | Catálogo Comercial</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">DS • Bootstrap 5</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPortifolio" aria-controls="menuPortifolio" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPortifolio">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="desafio01.html">Desafio 01</a></li>
+          <li class="nav-item"><a class="nav-link active" href="desafio02.html" aria-current="page">Desafio 02</a></li>
+          <li class="nav-item"><a class="nav-link" href="desafio03.html">Desafio 03</a></li>
+          <li class="nav-item"><a class="nav-link" href="desafio04.html">Desafio 04</a></li>
+          <li class="nav-item"><a class="nav-link" href="desafio05.html">Desafio 05</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="container flex-grow-1 py-5">
+    <div class="text-center mb-5">
+      <span class="badge text-bg-success">Etapa 02 • Grid 12 Colunas</span>
+      <h1 class="display-6 fw-bold mt-2">Armazém Local</h1>
+      <p class="lead text-muted mb-1">Produtos úteis para facilitar sua rotina.</p>
+      <p class="small text-secondary">Loja fictícia • Campo Largo - Paraná</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fca9f4?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Caneca artesanal" style="height:220px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 card-title fw-bold">Caneca artesanal</h2>
+            <p class="card-text text-muted flex-grow-1">Caneca de cerâmica feita à mão, ideal para presentear.</p>
+            <p class="fs-4 fw-bold text-success mb-3">R$ 39,90</p>
+            <a href="mailto:contato@armazemlocal.com?subject=Interesse%20em%20Caneca%20artesanal" class="btn btn-success mt-auto">Tenho interesse</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Caderno criativo" style="height:220px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 card-title fw-bold">Caderno criativo</h2>
+            <p class="card-text text-muted flex-grow-1">Capa resistente e folhas pautadas para suas ideias.</p>
+            <p class="fs-4 fw-bold text-success mb-3">R$ 29,90</p>
+            <a href="mailto:contato@armazemlocal.com?subject=Interesse%20em%20Caderno%20criativo" class="btn btn-success mt-auto">Tenho interesse</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Mochila urbana" style="height:220px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 card-title fw-bold">Mochila urbana</h2>
+            <p class="card-text text-muted flex-grow-1">Modelo versátil para a rotina de estudos e trabalho.</p>
+            <p class="fs-4 fw-bold text-success mb-3">R$ 119,90</p>
+            <a href="mailto:contato@armazemlocal.com?subject=Interesse%20em%20Mochila%20urbana" class="btn btn-success mt-auto">Tenho interesse</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Garrafa térmica" style="height:220px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 card-title fw-bold">Garrafa térmica</h2>
+            <p class="card-text text-muted flex-grow-1">Conserva sua bebida e acompanha você durante o dia.</p>
+            <p class="fs-4 fw-bold text-success mb-3">R$ 59,90</p>
+            <a href="mailto:contato@armazemlocal.com?subject=Interesse%20em%20Garrafa%20térmica" class="btn btn-success mt-auto">Tenho interesse</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Luminária de mesa" style="height:220px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 card-title fw-bold">Luminária de mesa</h2>
+            <p class="card-text text-muted flex-grow-1">Iluminação confortável para leitura e estudos.</p>
+            <p class="fs-4 fw-bold text-success mb-3">R$ 79,90</p>
+            <a href="mailto:contato@armazemlocal.com?subject=Interesse%20em%20Luminária%20de%20mesa" class="btn btn-success mt-auto">Tenho interesse</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Fone sem fio" style="height:220px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 card-title fw-bold">Fone sem fio</h2>
+            <p class="card-text text-muted flex-grow-1">Som prático para música, chamadas e momentos de foco.</p>
+            <p class="fs-4 fw-bold text-success mb-3">R$ 89,90</p>
+            <a href="mailto:contato@armazemlocal.com?subject=Interesse%20em%20Fone%20sem%20fio" class="btn btn-success mt-auto">Tenho interesse</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="bg-dark text-white-50 text-center py-3 mt-auto">
+    <div class="container">
+      <small>Curso Técnico em Desenvolvimento de Sistemas • SESI/SENAI Campo Largo</small>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
